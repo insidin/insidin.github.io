@@ -5,7 +5,7 @@ tags: ["agentic AI", "ai governance", "enterprise architecture", "AI platforms"]
 socialLinks:
   - platform: "linkedin"
     url: "https://lnkd.in/p/eTTUvSB8"
-draft: true
+draft: false
 ---
 
 "We have approved Copilot" or "we have an enterprise AI platform" does not settle where a particular agent should be built.
